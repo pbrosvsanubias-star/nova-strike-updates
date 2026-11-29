@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.novastrike.game.papa",
-  "versionCode": 111,
-  "versionName": "1.97.1",
-  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.97.1/Nova-Strike-1.97.1.apk",
-  "sha256": "21ca4da8ef414ce20b02453058ad7f61582eeddacd61e04d1f0dd818d05c35bd",
-  "sizeBytes": 167716656,
-  "notes": "Nova Strike Papa · Version 1.97.1\n\n✨ NEU\n• ❄️ Beim ersten Start fällt sanft Schnee unter dem Nordlicht. Der persönliche Gruß lautet „Alles Gute zum Geburtstag, Papa!“.\n\n📌 WICHTIG\n• Hast du den Geburtstagsgruß schon gesehen, öffnet sich nach dem Update direkt das Spiel."
+  "versionCode": 112,
+  "versionName": "1.97.2",
+  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.97.2/Nova-Strike-1.97.2.apk",
+  "sha256": "c7701efa8e72e9a5ef9ceb344b593b8c25d0d6ebd70b2316400b735d8442cc1a",
+  "sizeBytes": 167708289,
+  "notes": "Nova Strike Papa · Version 1.97.2\n\n✨ NEU\n• Zum ersten „Alles Gute zum Geburtstag, Papa!“ erklingt eine kurze Wintermelodie mit leisen Glöckchen. Beim Wechsel ins Spiel oder in den Hintergrund verstummt sie sofort.\n\n📌 WICHTIG\n• Wenn du den Geburtstagsgruß schon gesehen hast, geht es nach dem Update direkt ins Spiel."
 }
