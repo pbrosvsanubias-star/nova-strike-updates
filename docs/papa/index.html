@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1423">
+  <meta name="referrer" content="no-referrer">
+  <title>Nova Strike · Für Papa</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { min-height: 100vh; margin: 0; padding: 1.5rem; display: grid; place-items: center;
+      font-family: system-ui, sans-serif; color: #e9f6ff; background: radial-gradient(ellipse at 65% 0%, #26324d, #101b2a 48%, #080d17); }
+    main { max-width: 30rem; padding: clamp(1.7rem, 6vw, 3rem); border: 1px solid #455c71;
+      border-top: 2px solid #f1c974; border-radius: 1rem; background: #111e30; }
+    small { color: #accddc; text-transform: uppercase; font-weight: 700; letter-spacing: .14em; }
+    h1 { line-height: 1.05; margin: .8rem 0 1rem; font-size: clamp(2.2rem, 7vw, 3rem); color: #ffdf9a; }
+    p { line-height: 1.6; margin: 0 0 1.5rem; }
+    a { display: inline-block; background: #f4cd7f; color: #111e30; padding: .9rem 1.2rem;
+      border-radius: .4rem; font-weight: bold; text-decoration: none; }
+    a:focus-visible { outline: 3px solid #67e5fc; outline-offset: 5px; }
+  </style>
+</head>
+<body>
+  <main>
+    <small>Nova Strike · Android · Version 1.97</small>
+    <h1>Für Papa</h1>
+    <p>Deine Geschenkversion wird heruntergeladen. Falls der Download nicht startet, tippe auf den Button.</p>
+    <a id="apk" href="https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.97/Nova-Strike-1.97.apk">Geschenkversion herunterladen</a>
+  </main>
+  <script>
+    window.addEventListener('pageshow', (event) => {
+      const navigation = window.performance?.getEntriesByType?.('navigation')[0];
+      if (!event.persisted && navigation?.type !== 'back_forward') {
+        window.location.replace(document.getElementById('apk').href);
+      }
+    }, { once: true });
+  </script>
+</body>
+</html>

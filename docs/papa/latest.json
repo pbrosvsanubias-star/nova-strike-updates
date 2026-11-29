@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "packageName": "com.novastrike.game.papa",
+  "versionCode": 110,
+  "versionName": "1.97",
+  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.97/Nova-Strike-1.97.apk",
+  "sha256": "de1a368d07a614760e4119bb1e4425200681589fbaeabb9edbd83275f35eee17",
+  "sizeBytes": 167355956,
+  "notes": "Nova Strike Papa · Version 1.97\n\n✨ NEU\n• Beim ersten Start begrüßt dich Nova Strike mit „Herzlichen Glückwunsch, Papa!“ und einem animierten Sternenhimmel.\n• Die Papa-Ausgabe hat ein eigenes App-Symbol mit einem kleinen Geschenk. Du kannst sie neben Nova Strike installieren und einen eigenen Spielstand beginnen.\n\n📌 WICHTIG\n• Der Geschenk-QR-Code führt direkt zur Papa-Ausgabe. Spätere Spielupdates bekommst du über „Update“ im Hauptmenü dieser Ausgabe.\n• Der Glückwunsch erscheint einmal pro Installation. Dein Fortschritt und die Begrüßungseinstellung bleiben bei Updates erhalten."
+}
