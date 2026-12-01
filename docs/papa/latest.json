@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.novastrike.game.papa",
-  "versionCode": 115,
-  "versionName": "1.100",
-  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.100/Nova-Strike-1.100.apk",
-  "sha256": "4e3bc6b5ca54e7a9f98ba3b59a0f5de7a341aa942436470700cdc763f914dbff",
-  "sizeBytes": 169311727,
-  "notes": "Nova Strike · Version 1.100\n\n✨ NEU\n• Schiffsteile-Kisten enthalten jetzt acht weitere Baumaterialien, darunter Titanplatten, Mikrochips und Plasmaspulen.\n• Mit etwas Glück findest du einen Plasmainjektor, Flugstabilisator, ein Reparaturmodul oder einen Energieverteiler.\n\n🔧 VERBESSERT\n• Auf Neonex greifen die Staffeln dichter hintereinander an. Spätere Sektoren schicken mehr Gegner und bis zu sechs Wellen in den Finales.\n• Die Kernintelligenz feuert in ihrer letzten Kampfphase eine angekündigte Feuerwand mit einer wechselnden Lücke."
+  "versionCode": 116,
+  "versionName": "1.101",
+  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.101/Nova-Strike-1.101.apk",
+  "sha256": "5d1a4bce2104e6d64e578ab041a960cd209a0c4e7c999c604cd829beedbce716",
+  "sizeBytes": 169318828,
+  "notes": "Nova Strike · Version 1.101\n\n✨ NEU\n• Im Sternenbasar kannst du jetzt Promo-Codes einlösen.\n• Das Post-Symbol rechts unten in der Planetenauswahl öffnet dein Postfach. Dort holst du deine Promo-Belohnungen ab.\n• Mit novastrikebetaplayer erhältst du einmal pro Spielstand 1.000 Credits."
 }
