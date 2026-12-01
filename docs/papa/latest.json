@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.novastrike.game.papa",
-  "versionCode": 114,
-  "versionName": "1.99",
-  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.99/Nova-Strike-1.99.apk",
-  "sha256": "9a86e7e9b6ed1bbba42c41580fabef6fb2174c0710154c6cb81e7fbf8e0ea72d",
-  "sizeBytes": 169037612,
-  "notes": "Nova Strike · Version 1.99\n\n✨ NEU\n• Der Bereich „Schiffsteile“ im Sternenbasar ist geöffnet. Entdecke sieben Kisten im neuen Frachtdock.\n• In den Kisten findest du meistens Baumaterial, gelegentlich Verfeinerungsstaub und selten ein fertiges Schiffsteil. Die Fundchancen stehen bei jeder Kiste.\n• Im Materiallager siehst du deine Funde und wie viel du davon gesammelt hast."
+  "versionCode": 115,
+  "versionName": "1.100",
+  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.100/Nova-Strike-1.100.apk",
+  "sha256": "4e3bc6b5ca54e7a9f98ba3b59a0f5de7a341aa942436470700cdc763f914dbff",
+  "sizeBytes": 169311727,
+  "notes": "Nova Strike · Version 1.100\n\n✨ NEU\n• Schiffsteile-Kisten enthalten jetzt acht weitere Baumaterialien, darunter Titanplatten, Mikrochips und Plasmaspulen.\n• Mit etwas Glück findest du einen Plasmainjektor, Flugstabilisator, ein Reparaturmodul oder einen Energieverteiler.\n\n🔧 VERBESSERT\n• Auf Neonex greifen die Staffeln dichter hintereinander an. Spätere Sektoren schicken mehr Gegner und bis zu sechs Wellen in den Finales.\n• Die Kernintelligenz feuert in ihrer letzten Kampfphase eine angekündigte Feuerwand mit einer wechselnden Lücke."
 }
