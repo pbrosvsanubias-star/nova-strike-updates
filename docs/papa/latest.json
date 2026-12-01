@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.novastrike.game.papa",
-  "versionCode": 113,
-  "versionName": "1.98",
-  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.98/Nova-Strike-1.98.apk",
-  "sha256": "96f29e0176838210934aa700a5b2ff91602a060d17cff098740cae8785ba9e9c",
-  "sizeBytes": 168525073,
-  "notes": "Nova Strike · Version 1.98\n\n✨ NEU\n• Neonex ist da: Erkunde den Cyberplaneten mit 350 Missionen in 14 Sektoren.\n• Kämpfe gegen neue Drohnen und Maschinenjäger, den Proxy-Wächter und die Kernintelligenz.\n• Wähle auf der Missionskarte einen Sektor aus, um direkt dorthin zu springen.\n• Deine regulär erspielten Neonex-Sterne zählen für die Online-Rangliste.\n\n📌 WICHTIG\n• Neonex wird freigeschaltet, sobald du alle Missionen auf Kryon im regulären Spielmodus abgeschlossen hast."
+  "versionCode": 114,
+  "versionName": "1.99",
+  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.99/Nova-Strike-1.99.apk",
+  "sha256": "9a86e7e9b6ed1bbba42c41580fabef6fb2174c0710154c6cb81e7fbf8e0ea72d",
+  "sizeBytes": 169037612,
+  "notes": "Nova Strike · Version 1.99\n\n✨ NEU\n• Der Bereich „Schiffsteile“ im Sternenbasar ist geöffnet. Entdecke sieben Kisten im neuen Frachtdock.\n• In den Kisten findest du meistens Baumaterial, gelegentlich Verfeinerungsstaub und selten ein fertiges Schiffsteil. Die Fundchancen stehen bei jeder Kiste.\n• Im Materiallager siehst du deine Funde und wie viel du davon gesammelt hast."
 }
