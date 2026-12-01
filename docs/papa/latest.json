@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.novastrike.game.papa",
-  "versionCode": 112,
-  "versionName": "1.97.2",
-  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.97.2/Nova-Strike-1.97.2.apk",
-  "sha256": "c7701efa8e72e9a5ef9ceb344b593b8c25d0d6ebd70b2316400b735d8442cc1a",
-  "sizeBytes": 167708289,
-  "notes": "Nova Strike Papa · Version 1.97.2\n\n✨ NEU\n• Zum ersten „Alles Gute zum Geburtstag, Papa!“ erklingt eine kurze Wintermelodie mit leisen Glöckchen. Beim Wechsel ins Spiel oder in den Hintergrund verstummt sie sofort.\n\n📌 WICHTIG\n• Wenn du den Geburtstagsgruß schon gesehen hast, geht es nach dem Update direkt ins Spiel."
+  "versionCode": 113,
+  "versionName": "1.98",
+  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.98/Nova-Strike-1.98.apk",
+  "sha256": "96f29e0176838210934aa700a5b2ff91602a060d17cff098740cae8785ba9e9c",
+  "sizeBytes": 168525073,
+  "notes": "Nova Strike · Version 1.98\n\n✨ NEU\n• Neonex ist da: Erkunde den Cyberplaneten mit 350 Missionen in 14 Sektoren.\n• Kämpfe gegen neue Drohnen und Maschinenjäger, den Proxy-Wächter und die Kernintelligenz.\n• Wähle auf der Missionskarte einen Sektor aus, um direkt dorthin zu springen.\n• Deine regulär erspielten Neonex-Sterne zählen für die Online-Rangliste.\n\n📌 WICHTIG\n• Neonex wird freigeschaltet, sobald du alle Missionen auf Kryon im regulären Spielmodus abgeschlossen hast."
 }
