@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.novastrike.game.papa",
-  "versionCode": 117,
-  "versionName": "1.102",
-  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.102/Nova-Strike-1.102.apk",
-  "sha256": "f1b81ea20f816d13edecdc461cb88bc17e7d223a645acc15a523b6cc9a8ef4cd",
-  "sizeBytes": 169324304,
-  "notes": "🚀 NOVA STRIKE – UPDATE 1.102\n\n✨ NEU\n\n- 🪐 In der Planetenauswahl siehst du jetzt direkt, wie viele Missionen du geschafft und wie viele Sterne du gesammelt hast. Im Easy-Modus siehst du deinen eigenen Easy-Fortschritt.\n- ⏸️ Das neue Pausenmenü zeigt dein Schiff, den Planeten, die Mission und die Schwierigkeit.\n\n🔧 VERBESSERT\n\n- 👆 Wische nach links zum nächsten Planeten und nach rechts zurück.\n- 🛸 Im Hangar bleibt die Schiffsliste beim Antippen an ihrem Platz. Die Schiffsinfo findest du direkt neben „Evolution“.\n- 🗺️ Lange Missionsnamen und große Credit-Beträge passen jetzt auch auf kleine Bildschirme. Auf Neonex stimmt beim erneuten Öffnen der Karte die Sektoranzeige.\n- 🎁 Der Sternenbasar ist übersichtlicher. Beim Einlösen eines Promo-Codes bleibt die Rückmeldung über der Menüleiste sichtbar.\n- 📱 Auf Handys mit Kameraaussparung bleibt oben mehr Platz fürs Spiel."
+  "versionCode": 118,
+  "versionName": "1.103",
+  "apkUrl": "https://github.com/pbrosvsanubias-star/nova-strike-updates/releases/download/papa-v1.103/Nova-Strike-1.103.apk",
+  "sha256": "24e03c44799b30a748dfa34971e315532010320107f18ddef7f95a728a89a41d",
+  "sizeBytes": 169323392,
+  "notes": "🚀 NOVA STRIKE – UPDATE 1.103\n\n🗑️ ENTFERNT\n\n- 🪐 Die Missions- und Sternenzähler unter den Planetennamen sind in beiden Spielmodi entfernt. Auf der Missionskarte siehst du deinen Fortschritt weiterhin."
 }
